@@ -1,10 +1,8 @@
 # Get help
 
-Read the [README](README.md) and [contribution guide](CONTRIBUTING.md) for setup and development instructions.
-For usage questions, use [project issue tracker](https://github.com/StackAnvil/patches/issues).
-
-For a reproducible defect or feature request, use [the issue tracker](https://github.com/StackAnvil/patches/issues).
-Name the repository and affected version in reports sent to a shared tracker.
+[Check the supported versions](https://stackanvil.pistonmaster.net/releases/) and [follow the player guide](https://stackanvil.pistonmaster.net/getting-started/).
+For questions, defects and feature requests about the stack, use the [patch tracker](https://github.com/StackAnvil/patches/issues).
+Name the affected project and the StackAnvil release tag.
 Search existing reports before opening another issue. Add new evidence to an existing report when it covers the same problem.
 
 ## Details that help
